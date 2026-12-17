@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Valentino García Vazquez | Estudiante de Ingeniería en Informática</title>
+<meta name="description" content="Portafolio de Valentino García Vazquez, estudiante de Ingeniería en Informática en FIUBA (UBA): sistemas, backend, algoritmos y concurrencia.">
+<meta property="og:title" content="Valentino García Vazquez | Portafolio">
+<meta property="og:description" content="Estudiante de Ingeniería en Informática en FIUBA. Sistemas, backend, algoritmos y concurrencia.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚙️</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=IBM+Plex+Mono:wght@400&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#EEF1F6;--surface:#fff;--ink:#0F1B2D;--mute:#52607A;--line:#CBD3E1;--acc:#2447F5;--acc-ink:#fff;
+--display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--body:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace}
+@media (prefers-color-scheme:dark){:root{--bg:#0C1220;--surface:#131B2E;--ink:#E8EDF7;--mute:#93A0BA;--line:#243049;--acc:#7C97FF;--acc-ink:#0C1220}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 var(--body)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:4px}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.5rem}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:3.5rem;flex-wrap:wrap}
+.logo{font:800 1.1rem var(--display);text-decoration:none}
+nav{display:flex;gap:1.25rem;font-size:.95rem}
+nav a{text-decoration:none;color:var(--mute)}
+nav a:hover{color:var(--ink)}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center;padding:5rem 0 4rem}
+h1{font:800 clamp(2.6rem,6.5vw,4.6rem)/1 var(--display);letter-spacing:-.03em;margin:0 0 1.5rem}
+.lead{font-size:1.2rem;color:var(--mute);max-width:34rem;margin:0 0 2rem}
+.btns{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.7rem 1.2rem;border-radius:.5rem;border:1px solid var(--ink);text-decoration:none;font-weight:500;background:none;color:var(--ink);font-family:inherit;font-size:1rem;cursor:pointer}
+.btn.main{background:var(--acc);border-color:var(--acc);color:var(--acc-ink)}
+.btn:hover{transform:translateY(-1px)}
+pre.struct{margin:0;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:.25rem .75rem .75rem .25rem;padding:1.25rem 1.5rem;font:400 .9rem/1.8 var(--mono);overflow-x:auto}
+pre.struct span{display:block;white-space:pre;opacity:0;animation:in .4s forwards}
+pre.struct b{font-weight:400;color:var(--acc)}
+pre.struct i{font-style:normal;color:var(--mute)}
+@keyframes in{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
+section{padding:3.5rem 0;border-top:1px solid var(--line)}
+h2{font:800 clamp(1.8rem,4vw,2.4rem)/1.1 var(--display);letter-spacing:-.02em;margin:0 0 .5rem}
+.sub{color:var(--mute);margin:0 0 2rem;max-width:38rem}
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.5rem}
+.filters button{font:500 .9rem var(--body);padding:.4rem .9rem;border-radius:2rem;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.p{display:grid;grid-template-columns:13rem 1fr;gap:.5rem 2rem;padding:1.5rem 0;border-top:1px solid var(--line)}
+.p:first-of-type{border-top:0}
+.p h3{font:600 1.3rem/1.2 var(--display);margin:0 0 .4rem}
+.p.feat h3{font-size:1.7rem}
+.p.feat{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:.25rem .75rem .75rem .25rem;padding:1.75rem;margin-bottom:.75rem}
+.badge{font-size:.82rem;color:var(--mute)}
+.p p{margin:0 0 .75rem}
+.mine{color:var(--ink);border-left:2px solid var(--acc);padding-left:.75rem;font-size:.98rem}
+.tags{display:flex;gap:.4rem;flex-wrap:wrap;list-style:none;padding:0;margin:0 0 .75rem}
+.tags li{font:400 .8rem var(--mono);background:var(--bg);border:1px solid var(--line);border-radius:.3rem;padding:.1rem .5rem}
+.links{display:flex;gap:1.25rem;flex-wrap:wrap;font-weight:500}
+.links a{color:var(--acc)}
+.stack{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:2rem}
+.stack h3{font:600 1.05rem var(--display);margin:0 0 .6rem}
+.stack ul{margin:0;padding:0;list-style:none;display:flex;gap:.4rem;flex-wrap:wrap}
+.stack li{background:var(--surface);border:1px solid var(--line);border-radius:.3rem;padding:.2rem .65rem;font-size:.95rem}
+.edu h3{font:600 1.25rem var(--display);margin:0}
+.edu p{margin:.25rem 0 0;color:var(--mute)}
+.contact a.mail{font:800 clamp(1.3rem,3.5vw,2rem) var(--display);text-decoration-color:var(--acc);text-underline-offset:.3em}
+footer{border-top:1px solid var(--line);padding:2rem 0;color:var(--mute);font-size:.9rem}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding:3rem 0 2.5rem}.p{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){pre.struct span{animation:none;opacity:1}html{scroll-behavior:auto}.btn:hover{transform:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="#top">Valentino García</a>
+<nav aria-label="Principal"><a href="#proyectos">Proyectos</a><a href="#tecnologias">Tecnologías</a><a href="#educacion">Educación</a><a href="#contacto">Contacto</a></nav></div></header>
+
+<main id="top">
+<div class="wrap">
+<div class="hero">
+<div>
+<h1>Valentino García Vazquez</h1>
+<p class="lead">Estudiante de Ingeniería en Informática en FIUBA. Me gusta entender cómo funcionan los sistemas por dentro y convertir problemas complejos en código claro y mantenible, desde sockets y threads en C++ hasta APIs en Spring Boot.</p>
+<div class="btns"><a class="btn main" href="#proyectos">Ver proyectos</a><a class="btn" href="#contacto">Contacto</a><!-- CV: subí cv.pdf al repo y descomentá: <a class="btn" href="cv.pdf">Descargar CV</a> --></div>
+</div>
+<pre class="struct" aria-label="Resumen en forma de struct"><span style="animation-delay:.1s"><b>struct</b> Valentino {</span><span style="animation-delay:.25s">  carrera:  <i>"Ing. en Informática"</i>,</span><span style="animation-delay:.4s">  facultad: <i>"FIUBA · UBA"</i>,</span><span style="animation-delay:.55s">  año:      <i>4</i>,</span><span style="animation-delay:.7s">  ciudad:   <i>"Buenos Aires"</i>,</span><span style="animation-delay:.85s">  intereses: [<i>"sistemas"</i>, <i>"backend"</i>,</span><span style="animation-delay:1s">              <i>"concurrencia"</i>, <i>"algoritmos"</i>],</span><span style="animation-delay:1.15s">}</span></pre>
+</div>
+
+<section id="proyectos">
+<h2>Proyectos</h2>
+<p class="sub">Trabajos de la carrera, en equipo e individuales. Cada uno enlaza a su repositorio.</p>
+<div class="filters" role="group" aria-label="Filtrar proyectos" id="filters"></div>
+<div id="list"></div>
+</section>
+
+<section id="tecnologias">
+<h2>Tecnologías</h2>
+<p class="sub">Con lo que trabajé a lo largo de la carrera.</p>
+<div class="stack">
+<div><h3>Lenguajes</h3><ul><li>Go</li><li>Java</li><li>C</li><li>C++</li><li>Python</li><li>JavaScript</li><li>Bash</li><li>Clojure</li><li>SQL</li></ul></div>
+<div><h3>Backend y datos</h3><ul><li>Spring Boot</li><li>PostgreSQL</li><li>MySQL</li><li>MongoDB</li><li>Neo4j</li><li>Docker</li><li>GitHub Actions</li></ul></div>
+<div><h3>Sistemas y prácticas</h3><ul><li>Linux</li><li>Concurrencia</li><li>Sockets</li><li>API REST</li><li>Testing</li><li>BDD</li><li>MVC</li><li>Metodologías ágiles</li></ul></div>
+</div>
+</section>
+
+<section id="educacion" class="edu">
+<h2>Educación</h2>
+<h3>Ingeniería en Informática</h3>
+<p>Universidad de Buenos Aires (FIUBA) · En curso</p>
+</section>
+
+<section id="contacto" class="contact">
+<h2>Contacto</h2>
+<p class="sub">Escribime directamente o encontrame en estas redes.</p>
+<p><a class="mail" href="mailto:valenngv3@gmail.com">valenngv3@gmail.com</a></p>
+<div class="btns"><button class="btn" id="copy" type="button">Copiar email</button><a class="btn" href="https://github.com/Valenn32005" target="_blank" rel="noopener">GitHub</a><a class="btn" href="https://www.linkedin.com/in/valentino-garcia-vazquez-08808b375" target="_blank" rel="noopener">LinkedIn</a></div>
+</section>
+</div>
+</main>
+<footer><div class="wrap">© <span id="y">2026</span> Valentino García Vazquez</div></footer>
+
+<script>
+const R="https://github.com/Valenn32005/";
+// Para agregar un proyecto: copiá un objeto, cambiá los datos y listo.
+const PROJECTS=[
+{n:"AlToque",cat:"Web",team:true,feat:true,
+ d:"Plataforma web que conecta clientes con profesionales de servicios para solicitar, cotizar y contratar trabajos de forma segura. Incluye pagos con retención de fondos, reseñas de ambos lados, reclamos con evidencias, verificación de identidad mediante un microservicio y modo administrador. Proceso ágil completo hasta un MVP desplegado (GDSI, FIUBA).",
+ mine:"Mi aporte: módulo de calificaciones y reseñas, prototipos en Figma, documentación y deploy en Render.",
+ t:["Java","Spring Boot","PostgreSQL","Docker","Render"],l:[["Backend",R+"altoque-backend"],["Frontend",R+"altoque-frontend"]]},
+{n:"Stardew Valley: Threads",cat:"Sistemas",team:false,
+ d:"Servidor multicliente con un thread por cliente, monitores para sincronizar partidas compartidas, RAII y manejo de errores con excepciones (Taller de Programación).",
+ t:["C++17","POSIX threads","Linux"],l:[["Código",R+"threads-tp"]]},
+{n:"Stardew Valley: Sockets",cat:"Sistemas",team:false,
+ d:"Cliente y servidor que se comunican con un protocolo binario big-endian sobre sockets TCP, con serialización de enteros a bytes.",
+ t:["C++20","Sockets TCP","Linux"],l:[["Código",R+"sockets-tp"]]},
+{n:"Algueiza Flight System",cat:"Algoritmos",team:true,
+ d:"Sistema de gestión y análisis de vuelos con HashMap, BST y Heap propios para consultas eficientes, filtrado por rangos temporales y operaciones por prioridad.",
+ t:["Go","Estructuras de datos"],l:[["Código",R+"Algueiza-Flight-System"]]},
+{n:"Yet Another Battle City",cat:"Juegos",team:true,
+ d:"Recreación de Battle City con arquitectura MVC, modo individual y cooperativo local, IA para enemigos, power-ups, colisiones y pruebas automatizadas.",
+ t:["Java","JavaFX","MVC"],l:[["Código",R+"Yet-Another-Battle-City"]]},
+{n:"PixelForge",cat:"Herramientas",team:false,
+ d:"Lenguaje sencillo para generar animaciones sobre una máquina virtual propia, con interfaz gráfica interactiva y procesamiento cuadro por cuadro.",
+ t:["Clojure","JavaFX","Máquina virtual"],l:[["Código",R+"PixelForge"]]},
+{n:"Sistema de gestión empresarial",cat:"Web",team:true,
+ d:"Proyecto incremental de Ingeniería de Software 1: backend del Squad 1 con API REST y pruebas, y frontend web de la Tribu B integrado con los backends de los squads.",
+ t:["API REST","Testing","Ágil"],l:[["Backend",R+"FIUBA-IS1-TPG-Squad-Backend"],["Frontend",R+"FIUBA-IS1-TPG-Tribu-Frontend"]]},
+{n:"Pokémon Team Builder",cat:"Web",team:true,
+ d:"Aplicación para explorar Pokémon, movimientos, habilidades y cadenas evolutivas, y crear equipos. Frontend en Svelte y backend en Python con CRUD y pruebas.",
+ t:["Svelte","Python","Alembic","SQL"],l:[["Frontend",R+"Los4Panzasticos-Frontend"],["Backend",R+"Los4Panzasticos-Backend"]]},
+{n:"Library Booking System",cat:"Web",team:false,
+ d:"Reservas de salas para una biblioteca, del análisis de requisitos y el modelado del dominio a la API REST y las pruebas (TP individual de Ingeniería de Software I).",
+ t:["Java","Spring Boot","Gradle"],l:[["Código",R+"Library-Booking-System"]]},
+{n:"Operating Systems",cat:"Sistemas",team:false,
+ d:"Procesos, concurrencia y comunicación entre procesos, con programación de bajo nivel y gestión de recursos.",
+ t:["C","Linux","Bash"],l:[["Código",R+"Operating-Systems"]]},
+{n:"Algorithms and Data Structures",cat:"Algoritmos",team:false,
+ d:"Implementaciones y ejercicios de algoritmos y estructuras de datos fundamentales, con foco en eficiencia y complejidad.",
+ t:["Go","Complejidad"],l:[["Código",R+"Algorithms-and-Data-Structures"]]},
+{n:"DexQuery",cat:"Herramientas",team:false,
+ d:"Herramienta que recibe un patrón de búsqueda, procesa datos de Pokémon y genera resultados intermedios y finales.",
+ t:["Bash","Linux"],l:[["Código",R+"DexQuery"]]},
+{n:"OpenCode Toolkit",cat:"Herramientas",team:false,
+ d:"Skills y comandos reutilizables para OpenCode que cubren análisis de interesados, modelado de dominio, historias de usuario, documentación e implementación con BDD.",
+ t:["OpenCode","Node.js","Markdown"],l:[["Código",R+"OpenCode-Toolkit"]]}
+];
+const cats=["Todos",...new Set(PROJECTS.map(p=>p.cat))];
+const list=document.getElementById("list"),fl=document.getElementById("filters");
+function esc(s){return s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
+function render(cat){
+ list.innerHTML=PROJECTS.filter(p=>cat==="Todos"||p.cat===cat).map(p=>
+ `<article class="p${p.feat?" feat":""}"><div><h3>${esc(p.n)}</h3><span class="badge">${p.team?"En equipo":"Individual"} · ${esc(p.cat)}</span></div><div><p>${esc(p.d)}</p>${p.mine?`<p class="mine">${esc(p.mine)}</p>`:""}<ul class="tags">${p.t.map(x=>`<li>${esc(x)}</li>`).join("")}</ul><div class="links">${p.l.map(([a,u])=>`<a href="${u}" target="_blank" rel="noopener">${esc(a)}</a>`).join("")}</div></div></article>`).join("");
+ fl.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.c===cat));
+}
+fl.innerHTML=cats.map(c=>`<button type="button" data-c="${c}">${c}</button>`).join("");
+fl.addEventListener("click",e=>{if(e.target.dataset.c)render(e.target.dataset.c)});
+render("Todos");
+const cb=document.getElementById("copy");
+cb.addEventListener("click",async()=>{try{await navigator.clipboard.writeText("valenngv3@gmail.com");cb.textContent="Email copiado"}catch(e){cb.textContent="Copialo desde el link"}setTimeout(()=>cb.textContent="Copiar email",2000)});
+document.getElementById("y").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
